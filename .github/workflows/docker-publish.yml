@@ -214,6 +214,7 @@ jobs:
     if: needs.CheckTag.outputs.tag != ''
     env:
       platform: linux/arm/v7
+      WEB_SERVER_ONLY: true
     steps:
       - name: Prepare
         run: |
